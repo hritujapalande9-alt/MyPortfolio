@@ -1,4 +1,4 @@
 # MyPortfolio
 This is my first GitHub repository
-changes
+changes.
 This is a basic portfolio created using HTML and CSS only.
